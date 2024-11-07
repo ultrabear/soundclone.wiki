@@ -7,6 +7,7 @@
 - I want a landing page of other peoples' songs (showing newest first)
 - I want to see all of my songs
 - I want to see other songs by the same artist on a song's page
+- I want to be able to see the playcount of a song
 
 #### * Playlists
 
